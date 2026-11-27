@@ -1,0 +1,82 @@
+{
+ "intro": {
+  "dur": 1.567,
+  "speechEnd": 1.533,
+  "text": "Twoja Firma."
+ },
+ "questions": {
+  "dur": 6.269,
+  "speechEnd": 6.223,
+  "text": "Ile to kosztuje? Jak szybko to zrobicie? Jak się z Wami skontaktować?"
+ },
+ "home1": {
+  "dur": 5.146,
+  "speechEnd": 5.108,
+  "text": "Pierwsze miejsce w głosowaniu konsumentów. I wszystko, czego szukasz, na jednej stronie."
+ },
+ "home2": {
+  "dur": 4.493,
+  "speechEnd": 4.458,
+  "text": "Jesteśmy otwarci codziennie. Godziny i telefony masz od razu pod ręką."
+ },
+ "home3": {
+  "dur": 4.859,
+  "speechEnd": 4.83,
+  "text": "Przykładowa kwestia lektora dla sceny „home3” – wygeneruj własną przez voiceover.py."
+ },
+ "home4": {
+  "dur": 4.833,
+  "speechEnd": 4.783,
+  "text": "Wystarczy kliknąć kategorię, a dania z opisem i ceną pojawiają się od razu."
+ },
+ "home5": {
+  "dur": 4.78,
+  "speechEnd": 4.737,
+  "text": "Przykładowa kwestia lektora dla sceny „home5” – wygeneruj własną przez voiceover.py."
+ },
+ "home6": {
+  "dur": 5.878,
+  "speechEnd": 5.851,
+  "text": "Przykładowa kwestia lektora dla sceny „home6” – wygeneruj własną przez voiceover.py."
+ },
+ "cat1": {
+  "dur": 3.579,
+  "speechEnd": 3.529,
+  "text": "Przykładowa kwestia lektora dla sceny „cat1” – wygeneruj własną przez voiceover.py."
+ },
+ "cat2": {
+  "dur": 4.18,
+  "speechEnd": 4.133,
+  "text": "Przykładowa kwestia lektora dla sceny „cat2” – wygeneruj własną przez voiceover.py."
+ },
+ "cat3": {
+  "dur": 4.441,
+  "speechEnd": 4.412,
+  "text": "Przykładowa kwestia lektora dla sceny „cat3” – wygeneruj własną przez voiceover.py."
+ },
+ "prz1": {
+  "dur": 1.62,
+  "speechEnd": 1.579,
+  "text": "Kontakt to cztery sale"
+ },
+ "prz2": {
+  "dur": 3.239,
+  "speechEnd": 3.204,
+  "text": "Przykładowa kwestia lektora dla sceny „prz2” – wygeneruj własną przez voiceover.py."
+ },
+ "prz3": {
+  "dur": 3.579,
+  "speechEnd": 3.529,
+  "text": "Zadzwoń, umów się na spotkanie, a resztą zajmiemy się my."
+ },
+ "devices": {
+  "dur": 5.93,
+  "speechEnd": 5.898,
+  "text": "Przykładowa kwestia lektora dla sceny „devices” – wygeneruj własną przez voiceover.py."
+ },
+ "outro": {
+  "dur": 4.859,
+  "speechEnd": 4.83,
+  "text": "Twoja Firma. Zadzwoń albo napisz już dziś."
+ }
+}

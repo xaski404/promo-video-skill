@@ -1,0 +1,33 @@
+{
+  "baseUrl": "https://example.com",
+  "pages": [
+    "/",
+    "/oferta"
+  ],
+  "outDir": "public/shots",
+  "cookieButtons": [
+    "Akceptuję",
+    "Accept"
+  ],
+  "targets": {
+    "/": [
+      [
+        "hero",
+        "h1",
+        0
+      ],
+      [
+        "cta",
+        "Kontakt",
+        0
+      ]
+    ],
+    "/oferta": [
+      [
+        "pricing",
+        "Cennik",
+        0
+      ]
+    ]
+  }
+}

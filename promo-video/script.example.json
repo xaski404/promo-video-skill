@@ -1,0 +1,27 @@
+{
+  "voice_id": "iP95p4xoKVk53GoZ742B",
+  "model_id": "eleven_multilingual_v2",
+  "language_code": "pl",
+  "segments": [
+    {
+      "key": "intro",
+      "text": "Twoja Firma."
+    },
+    {
+      "key": "questions",
+      "text": "Ile to kosztuje? Jak szybko to zrobicie? Jak się z Wami skontaktować?"
+    },
+    {
+      "key": "home1",
+      "text": "Wszystko, czego szukasz, na jednej stronie."
+    },
+    {
+      "key": "home2",
+      "text": "Godziny otwarcia i telefon masz od razu pod ręką."
+    },
+    {
+      "key": "outro",
+      "text": "Twoja Firma. Zadzwoń albo napisz już dziś."
+    }
+  ]
+}
